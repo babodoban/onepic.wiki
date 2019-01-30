@@ -3,3 +3,6 @@ var, let, const 차이점은?
 
 css selector 참고자료
 - https://www.w3schools.com/cssref/sel_active.asp
+
+css 디바이스 정보 기준 구분
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer
